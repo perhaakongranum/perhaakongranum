@@ -1,16 +1,14 @@
-## Hi there 👋
+# Per Håkon Granum
 
-<!--
-**perhaakongranum/perhaakongranum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designer og utvikler fra Gjøvik, Norge.
 
-Here are some ideas to get you started:
+## Arbeider med
+- WordPress temaer
+- Design og branding
+- Adobe scripting
+- Automatisering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Prosjekter
+- Granum design
+- WordPress temaer
+- Script for Illustrator / InDesign
